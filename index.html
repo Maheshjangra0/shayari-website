@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shayari - Haryanvi Poetry Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="weblogo bennam.jpeg" alt="Shayari Logo" class="logo-image">
+                <span class="logo-text">Benaam Shayar.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shayari" class="nav-link">Shayari</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">शायरी</h1>
+            <p class="hero-subtitle">Experience the Beauty of Haryanvi Poetry</p>
+            <button class="cta-button">Explore Shayari</button>
+        </div>
+        <div class="hero-accent"></div>
+    </section>
+
+    <!-- Category Filter Section -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Categories</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="love">💕 Love</button>
+                <button class="filter-btn" data-filter="sad">💔 Sad</button>
+                <button class="filter-btn" data-filter="life">🌟 Life</button>
+                <button class="filter-btn" data-filter="motivation">🚀 Motivation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shayari Cards Section -->
+    <section id="shayari" class="shayari-section">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            <div class="cards-grid" id="cardsGrid">
+                <!-- Cards will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Shayari</h2>
+            <div class="about-content">
+                <p>
+                    Shayari is a form of Urdu and Hindi poetry that expresses emotions and feelings with elegance and depth. 
+                    This platform celebrates the beauty of Haryanvi poetry by bringing together contemporary and classic shayaris 
+                    that touch the heart and inspire the soul.
+                </p>
+                <div class="about-features">
+                    <div class="feature">
+                        <span class="feature-icon">📖</span>
+                        <h3>Rich Collection</h3>
+                        <p>Curated selection of beautiful Hindi shayaris</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🎨</span>
+                        <h3>Beautiful Design</h3>
+                        <p>Modern, responsive interface for all devices</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🔍</span>
+                        <h3>Easy Navigation</h3>
+                        <p>Categorized shayaris for quick discovery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Shayari. Celebrating the beauty of Haryanvi poetry.</p>
+            <div class="social-links">
+                <div class="social-item">
+                    <i class="fab fa-instagram social-icon"></i>
+                    <a href="https://www.instagram.com/benaam.shayr0?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link" target="_blank">@benaam.shayr0</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Welcome Popup -->
+    <div class="popup-overlay" id="popupOverlay"></div>
+    <div class="welcome-popup" id="welcomePopup">
+        <button class="popup-close" id="popupClose">&times;</button>
+        <div class="popup-content">
+            <div class="popup-icon">✨</div>
+            <h2 class="popup-title">राम राम जी सारा ने 🙏!</h2>
+            <p class="popup-subtitle">Welcome to Benaam Shayar website</p>
+            <p class="popup-text">Dive into the world of beautiful Haryanvi poetry and celebrate the emotions that touch the soul.</p>
+            <button class="popup-button" id="popupButton">Start reading</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
